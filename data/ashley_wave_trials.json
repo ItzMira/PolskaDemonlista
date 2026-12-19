@@ -1,18 +1,18 @@
 {
     "id": 62912799,
     "name": "Ashley Wave Trials",
-    "author": "",
-    "creators": [],
-    "verifier": "",
-    "verification": "",
-    "percentToQualify": 100,
-    "password": "",
+    "author": "oddmod⁩",
+    "creators": ["oddmod⁩"],
+    "verifier": "Zoink",
+    "verification": "https://youtu.be/5YY1GgT-jVM",
+    "percentToQualify": 77,
+    "password": "Free To Copy",
     "records": [
         {
-            "user": "",
-            "link": "",
+            "user": "dovv1n",
+            "link": "https://youtu.be/5YY1GgT-jVM",
             "percent": 100,
-            "hz":
+            "hz": 240
         }
     ]
 }
